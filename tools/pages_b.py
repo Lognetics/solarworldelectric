@@ -113,7 +113,6 @@ def pricing():
       </div>
       <div class="btn-row" style="margin-top:28px">
         <a class="btn btn--primary" href="financing.html">How financing works</a>
-        <a class="btn btn--ghost" data-wa="Hello Solar World, I would like to apply for solar financing. Please tell me what I need.">Ask about financing</a>
       </div>
     </div>
     <div data-reveal="right">
@@ -477,7 +476,6 @@ def financing():
         <div><dt>Interest</dt><dd>Fixed 4%% monthly</dd></div>
         <div><dt>Disbursement</dt><dd>24–48 hours</dd></div>
       </div>
-      <a class="btn btn--primary btn--lg" data-wa="Hello Solar World, I would like to apply for solar financing. Please tell me what I need to get started.">Apply on WhatsApp %(wa)s</a>
     </div>
     <div class="steps" data-reveal="right">%(steps)s</div>
   </div>
@@ -518,9 +516,6 @@ def financing():
         </div>
       </div>
       <dl class="readout readout--total" id="rpOut" style="margin-top:18px"></dl>
-      <a class="btn btn--primary btn--block" id="rpSend" style="margin-top:16px" href="#">
-        Apply with these figures %(wa)s</a>
-      <p class="form-note">Sends your figures to our financing team on WhatsApp.</p>
     </div>
   </div>
 </section>
@@ -567,8 +562,7 @@ def financing():
         "faq": faq_block([g for g in FAQ_GROUPS if g["key"] == "cost"], single=True),
         "cta": cta_band("Start with 30% today",
                         "Send us what you want to power. We will issue a pro-forma invoice and walk you "
-                        "through the financing application at any of our offices.",
-                        wa_text="Hello Solar World, I would like to apply for solar financing."),
+                        "through the financing application at any of our offices."),
     }
 
 

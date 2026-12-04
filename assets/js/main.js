@@ -1018,13 +1018,6 @@
       });
     });
     cost.addEventListener('input', calc);
-    var send = $('#rpSend', root);
-    if (send) send.addEventListener('click', function (e) {
-      e.preventDefault();
-      window.open(wa('Hello Solar World, I would like to apply for solar financing.\n\n' +
-        (root.dataset.msg || '') + '\n\nPlease tell me what I need to get started.'), '_blank', 'noopener');
-      document.dispatchEvent(new CustomEvent('swe:lead', { detail: { source: 'finance_calculator' } }));
-    });
     calc();
   }
 
