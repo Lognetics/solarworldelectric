@@ -221,10 +221,6 @@ HERO_SLIDES = [
      "Your home, off the<br><span class=\"grad-text\">generator</span> for good",
      "Run your air conditioners, fridges, freezers and everything else through the night, silently, "
      "on stored sunlight."),
-    ("pkg/pkg-25kw.jpg",
-     "Own your system<br>from <span class=\"grad-text\">30% down</span>",
-     "Pay 30% upfront and spread the balance over 3, 6, 9 or 12 months. Financing disbursed in 24–48 hours, "
-     "installation straight after."),
 ]
 
 

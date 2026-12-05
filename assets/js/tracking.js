@@ -13,7 +13,7 @@
     // Primary conversions: a real person reaching us.
     whatsapp_click:  'KhJaCM_wsJ8dEODDi-s_',   // any WhatsApp button/link, chat widget or calculator "send to engineer"
     phone_click:     'W_KSCOrvqp8dEODDi-s_',   // any tap on a phone number (click-to-call)
-    lead_form:       'FN2OCOzAqZ8dEODDi-s_',   // consultation popup, contact form, financing application sent
+    lead_form:       'FN2OCOzAqZ8dEODDi-s_',   // consultation popup, contact form, calculator forms
     ai_chat_lead:    'Y4LECKGsqp8dEODDi-s_',   // visitor sent a message to the NETICS AI assistant
     // Secondary / observation conversions: interest, not contact.
     email_click:     '',
@@ -51,7 +51,6 @@
     if (el.closest('#smartCalc, #sizer, .package-result, .package-send')) return 'calculator';
     if (el.closest('#repay, [id^="rp"]')) return 'finance_calculator';
     if (el.closest('.hero')) return 'hero';
-    if (el.closest('.promo')) return 'promo';
     if (el.closest('footer')) return 'footer';
     if (el.closest('header, .nav, .topbar')) return 'header';
     return 'page_body';
